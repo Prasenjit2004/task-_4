@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/portfolio.png">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-gradient"></div>
+    <div class="particles" id="particles"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo-wrapper">
+                <a href="#" class="logo">P<span>D</span></a>
+                <div class="logo-text">My Portfolio</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> <span>Home</span></a></li>
+                <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> <span>About</span></a></li>
+                <li><a href="#todo" class="nav-link"><i class="fas fa-tasks"></i> <span>To-Do</span></a></li>
+                <li><a href="#products" class="nav-link"><i class="fas fa-shopping-bag"></i> <span>Products</span></a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> <span>Contact</span></a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h5 class="hero-subtitle">Hello, I'm</h5>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">PRASENJIT</span>
+                        <span class="gradient-text">DAS</span>
+                    </h1>
+                    <h2 class="hero-role">
+                        <span class="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">Future Software Engineer in progress.</p>
+                    <p class="hero-desc">Code • Create • Innovate</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Hire Me
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <i class="fas fa-code"></i> View Projects
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <div class="image-glow"></div>
+                        <!-- REPLACE THIS WITH YOUR PHOTO LINK -->
+                        <img src="my photo 2 (1).jpg" alt="Prasenjit Das" class="profile-image">
+                        <div class="image-border"></div>
+                        <div class="image-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Section -->
+    
+                    
+                <div class="photo-content">
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <div class="photo-text">
+                        <p>I am a 3rd year B.Tech student in Computer Science & Engineering at Swami Vivekananda University.</p>
+                        <p>I am passionate about programming, web development, and problem-solving, and I enjoy learning and building real-world projects. My goal is to become a skilled software engineer and grow in the tech field.</p>
+                        <div class="personal-info">
+                            <div class="info-item">
+                                <span class="info-label">Age:</span>
+                                <span class="info-value">21</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Location:</span>
+                                <span class="info-value">Barrackpore</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Email:</span>
+                                <span class="info-value">dprasenjit3321@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Freelance:</span>
+                                <span class="info-value available">Available</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- To-Do List Section -->
+    <section id="todo" class="todo-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Task <span class="highlight">Manager</span></h2>
+                <p class="section-subtitle">Organize your daily tasks with this interactive to-do list</p>
+            </div>
+            
+            <div class="todo-container">
+                <div class="todo-header">
+                    <div class="input-group">
+                        <div class="input-wrapper">
+                            <i class="fas fa-plus-circle"></i>
+                            <input type="text" id="todo-input" placeholder="Add a new task...">
+                        </div>
+                        <button id="add-todo" class="btn btn-primary">
+                            <i class="fas fa-plus"></i> Add
+                        </button>
+                    </div>
+                    <div class="todo-stats">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 id="total-tasks">0</h4>
+                                <p>Total Tasks</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 id="completed-tasks">0</h4>
+                                <p>Completed</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h4 id="pending-tasks">0</h4>
+                                <p>Pending</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="todo-filters">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="fas fa-layer-group"></i> All Tasks
+                    </button>
+                    <button class="filter-btn" data-filter="pending">
+                        <i class="fas fa-hourglass-half"></i> Pending
+                    </button>
+                    <button class="filter-btn" data-filter="completed">
+                        <i class="fas fa-check-double"></i> Completed
+                    </button>
+                </div>
+                
+                <div class="todo-list-container">
+                    <div class="todo-list" id="todo-list">
+                        <div class="empty-state">
+                            <div class="empty-icon">
+                                <i class="fas fa-clipboard-list"></i>
+                            </div>
+                            <h3>No tasks yet</h3>
+                            <p>Add a new task to get started!</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="todo-actions">
+                    <button id="clear-completed" class="btn btn-outline">
+                        <i class="fas fa-broom"></i> Clear Completed
+                    </button>
+                    <button id="clear-all" class="btn btn-danger">
+                        <i class="fas fa-trash-alt"></i> Clear All
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Product <span class="highlight">Showcase</span></h2>
+                <p class="section-subtitle">Browse through featured products with advanced filtering</p>
+            </div>
+            
+            <div class="products-wrapper">
+                <div class="products-sidebar">
+                    <div class="filter-card">
+                        <h3 class="filter-title">
+                            <i class="fas fa-filter"></i> Filters
+                        </h3>
+                        
+                        <div class="filter-group">
+                            <h4>Categories</h4>
+                            <div class="filter-options">
+                                <label class="filter-option active" data-category="all">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    <span class="option-text">All</span>
+                                </label>
+                                <label class="filter-option" data-category="electronics">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    <span class="option-text">Electronics</span>
+                                </label>
+                                <label class="filter-option" data-category="clothing">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    <span class="option-text">Clothing</span>
+                                </label>
+                                <label class="filter-option" data-category="books">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    <span class="option-text">Books</span>
+                                </label>
+                                <label class="filter-option" data-category="home">
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                    <span class="option-text">Home & Kitchen</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <h4>Price Range</h4>
+                            <div class="price-range">
+                                <div class="price-values">
+                                    <span id="min-price">$10</span>
+                                    <span id="max-price">$500</span>
+                                </div>
+                                <input type="range" id="price-slider" min="10" max="500" value="500">
+                                <div class="current-price">
+                                    Max: <span id="current-price">$500</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <h4>Rating</h4>
+                            <div class="rating-filter">
+                                <div class="rating-stars">
+                                    <div class="star" data-rating="1"><i class="fas fa-star"></i></div>
+                                    <div class="star" data-rating="2"><i class="fas fa-star"></i></div>
+                                    <div class="star active" data-rating="3"><i class="fas fa-star"></i></div>
+                                    <div class="star active" data-rating="4"><i class="fas fa-star"></i></div>
+                                    <div class="star active" data-rating="5"><i class="fas fa-star"></i></div>
+                                </div>
+                                <p class="rating-text">3 stars & above</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="products-main">
+                    <div class="products-header">
+                        <div class="products-info">
+                            <h3>Featured Products</h3>
+                            <p id="products-count">Showing 12 products</p>
+                        </div>
+                        <div class="products-sort">
+                            <div class="sort-select">
+                                <i class="fas fa-sort-amount-down"></i>
+                                <select id="sort-by">
+                                    <option value="default">Default</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="rating">Top Rated</option>
+                                    <option value="name">Name A-Z</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="products-grid" id="products-grid">
+                        <!-- Products will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+                <p class="section-subtitle">Have a project in mind? Let's work together!</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>Email</h3>
+                            <p>dprasenjit3321@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>Phone</h3>
+                            <p>6296531079</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>Location</h3>
+                            <p>Barrackpore</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-content">
+                            <h3>Availability</h3>
+                            <p>Mon - Fri, 9AM - 6PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <h3>Send me a message</h3>
+                        <p>I'll get back to you within 24 hours</p>
+                    </div>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email *</label>
+                                <input type="email" id="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    <div id="form-message" class="message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">P<span>D</span></a>
+                    <div class="logo-text">Prasenjit Das</div>
+                    <p>Creating digital experiences that inspire and engage</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#todo">To-Do List</a></li>
+                            <li><a href="#products">Products</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Web Development</a></li>
+                            <li><a href="#">UI/UX Design</a></li>
+                            <li><a href="#">Mobile Apps</a></li>
+                            <li><a href="#">Consulting</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 Prasenjit Das. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
